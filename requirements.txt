@@ -1,0 +1,14 @@
+# Core app
+streamlit==1.36.0
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0.post1
+pypdf==4.2.0
+python-docx==1.1.2
+numpy==1.26.4
+
+# OpenAI + deps
+openai==1.40.0
+tiktoken==0.7.0
+
+# IMPORTANT: pin httpx to 0.27.x (newer breaks OpenAI client with 'proxies' arg)
+httpx==0.27.2
